@@ -2,6 +2,30 @@
 
 Proyek ini adalah implementasi bot WhatsApp untuk customer service menggunakan n8n sebagai platform otomatisasi workflow dan WhatsApp gateway untuk konektivitas.
 
+---
+
+## 🚨 Tambahan: Analisis Traffic MikroTik WProxy
+
+### Dokumentasi baru untuk analisis traffic WProxy MikroTik:
+- 📄 **[Analisis Traffic WProxy MikroTik](./docs/analisis-traffic-wproxy-mikrotik.md)** - Analisis lengkap traffic wproxy dan troubleshooting
+- 📄 **[Quick Reference WProxy](./docs/quick-reference-wproxy.md)** - Command cepat troubleshooting
+- 🔧 **[Script MikroTik Proxy Checker](./scripts/mikrotik-proxy-checker.rsc)** - Script untuk troubleshooting proxy traffic
+- 🛡️ **[Script Block Suspicious Traffic](./scripts/block-suspicious-traffic.rsc)** - Script untuk block traffic mencurigakan
+
+**Temuan Utama:**
+- Traffic wproxy yang tinggi terdeteksi di IP Service List
+- Port 64874/64875 (non-standar) mencurigakan dan perlu investigasi
+- Device dengan IP 160.22.22.89 memiliki koneksi aktif yang tinggi
+- Multiple koneksi ke cloud providers (AWS, GCP, Alibaba, DigitalOcean)
+
+**Action yang Disarankan:**
+1. Identifikasi device dengan IP 160.22.22.89
+2. Analisis port 64874/64875 - cek aplikasi yang menggunakan
+3. Review konfigurasi web proxy MikroTik
+4. Implementasi firewall rules dan monitoring
+
+---
+
 ## Prasyarat
 
 - Node.js (versi 14 atau lebih baru)
@@ -24,7 +48,8 @@ Proyek ini adalah implementasi bot WhatsApp untuk customer service menggunakan n
 - `workflows/` - Berisi file workflow n8n
 - `templates/` - Template pesan respons
 - `config/` - File konfigurasi
-- `docs/` - Dokumentasi tambahan
+- `docs/` - Dokumentasi tambahan (termasuk analisis MikroTik)
+- `scripts/` - Script MikroTik untuk troubleshooting
 
 ## Penggunaan
 
