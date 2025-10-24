@@ -1,0 +1,62 @@
+# Quick OpenAI API Key Dorks
+
+## Google Dorks (Copy-paste ready)
+"OPENAI_API_KEY" "sk-"
+"openai_api_key" "sk-"
+"OPENAI-API-KEY" "sk-"
+"openai-api-key" "sk-"
+"OPENAI_API_KEY=" "sk-"
+"openai_api_key=" "sk-"
+"OPENAI-API-KEY=" "sk-"
+"openai-api-key=" "sk-"
+
+## File Type Specific
+filetype:env "OPENAI_API_KEY" "sk-"
+filetype:json "OPENAI_API_KEY" "sk-"
+filetype:yaml "OPENAI_API_KEY" "sk-"
+filetype:yml "OPENAI_API_KEY" "sk-"
+filetype:toml "OPENAI_API_KEY" "sk-"
+filetype:ini "OPENAI_API_KEY" "sk-"
+filetype:txt "OPENAI_API_KEY" "sk-"
+filetype:log "OPENAI_API_KEY" "sk-"
+
+## Site Specific
+site:github.com "OPENAI_API_KEY" "sk-"
+site:gitlab.com "OPENAI_API_KEY" "sk-"
+site:bitbucket.org "OPENAI_API_KEY" "sk-"
+site:pastebin.com "OPENAI_API_KEY" "sk-"
+site:hastebin.com "OPENAI_API_KEY" "sk-"
+site:dpaste.com "OPENAI_API_KEY" "sk-"
+site:justpaste.it "OPENAI_API_KEY" "sk-"
+site:paste.ee "OPENAI_API_KEY" "sk-"
+
+## Exclude Patterns
+"OPENAI_API_KEY" "sk-" -"your-api-key-here"
+"OPENAI_API_KEY" "sk-" -"replace-with-your-key"
+"OPENAI_API_KEY" "sk-" -"YOUR_API_KEY"
+"OPENAI_API_KEY" "sk-" -"example"
+"OPENAI_API_KEY" "sk-" -"placeholder"
+
+## Pattern Specific
+"OPENAI_API_KEY" "sk-proj-"
+"OPENAI_API_KEY" "sk-or-"
+"openai" "sk-" "api" "key"
+
+## Tutorial/Example Exclude
+"OPENAI_API_KEY" "sk-" -tutorial -example -demo -sample
+
+## GitHub Advanced Search
+"OPENAI_API_KEY" "sk-" language:python
+"OPENAI_API_KEY" "sk-" language:javascript
+"OPENAI_API_KEY" "sk-" language:typescript
+"OPENAI_API_KEY" "sk-" path:.env
+"OPENAI_API_KEY" "sk-" path:config
+"OPENAI_API_KEY" "sk-" path:secrets
+"OPENAI_API_KEY" "sk-" extension:env
+"OPENAI_API_KEY" "sk-" extension:json
+
+## Shodan
+"OPENAI_API_KEY" "sk-"
+"openai_api_key" "sk-"
+"OPENAI-API-KEY" "sk-"
+"openai-api-key" "sk-"
